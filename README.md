@@ -1,6 +1,6 @@
 # Minimal AI engineering baseline
 
-Version 1.1.
+Version 1.2.
 
 A small set of instruction templates for projects worked on by AI coding agents such as Claude Code
 and Codex. It aims to improve correctness and maintainability with minimal recurring overhead,
@@ -26,6 +26,9 @@ files in this folder from being loaded where they are.
    references" in `AGENTS.md`.
 5. Start a fresh session of each agent you use and check that it loaded the instructions.
 
+For a project that already has agent instructions, you can instead point your agent at
+[ADOPT.md](ADOPT.md). It assesses the project first and asks you before it changes anything.
+
 ## Contents
 
 | File | Use |
@@ -33,6 +36,7 @@ files in this folder from being loaded where they are.
 | [templates/AGENTS.md.template](templates/AGENTS.md.template) | Shared project instructions, read by Codex and (through the bridge) Claude |
 | [templates/CLAUDE.md.template](templates/CLAUDE.md.template) | Claude bridge that imports `AGENTS.md` |
 | [templates/high-integrity.md.template](templates/high-integrity.md.template) | Domain guide for financially or operationally consequential behavior |
+| [ADOPT.md](ADOPT.md) | Step-by-step adoption instructions an agent can follow in an existing project |
 | [LICENSE](LICENSE) | CC0 1.0 Universal public domain dedication |
 
 ## Version and ownership
