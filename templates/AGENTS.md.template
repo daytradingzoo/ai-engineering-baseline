@@ -1,6 +1,6 @@
 # Project instructions
 
-Engineering baseline: 1.2
+Engineering baseline: 1.3
 Project owner: <owner>
 Local deviations: <none, or short explanation>
 
@@ -40,7 +40,10 @@ Local deviations: <none, or short explanation>
    failure scenarios, and recovery constraints.
 
 5. Use the repository's existing verification tools. Add regression evidence
-   for meaningful behavioral defects. Exercise affected integration paths.
+   for meaningful behavioral defects. For a bug, reproduce it first, then show
+   the same check failing before the fix and passing after; where that is not
+   possible or not safe, say so and report what evidence you used instead.
+   Exercise affected integration paths.
    Do not weaken checks or replace expected results merely to make tests pass.
 
 6. Continue authorized safe local implementation and verification without
